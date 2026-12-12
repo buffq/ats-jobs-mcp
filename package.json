@@ -1,0 +1,61 @@
+{
+  "name": "@buffq/ats-jobs-mcp",
+  "version": "1.0.0",
+  "type": "module",
+  "publishConfig": {
+    "access": "public"
+  },
+  "description": "Fast, zero-API-key pure-HTTP Greenhouse, Lever, and Ashby ATS job board CLI, ESM SDK, and local stdio MCP server with verified tech company catalog, compensation extraction, and salary benchmarks.",
+  "license": "MIT",
+  "author": "buffq",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/buffq/ats-jobs-mcp.git"
+  },
+  "homepage": "https://github.com/buffq/ats-jobs-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/buffq/ats-jobs-mcp/issues"
+  },
+  "keywords": [
+    "ats",
+    "greenhouse",
+    "lever",
+    "ashby",
+    "jobs",
+    "job-board",
+    "salary",
+    "compensation",
+    "recruiting",
+    "mcp",
+    "model-context-protocol",
+    "cli",
+    "sdk",
+    "pure-http",
+    "ai-agents"
+  ],
+  "main": "./src/index.js",
+  "exports": "./src/index.js",
+  "bin": {
+    "ats-jobs-mcp": "bin/ats-jobs-mcp.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "LICENSE",
+    "README.md",
+    "README_CN.md",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "start": "node bin/ats-jobs-mcp.js serve",
+    "test": "node --test tests/*.test.js",
+    "test:live": "node --test tests/live-smoke.mjs"
+  },
+  "dependencies": {
+    "htmlparser2": "^10.0.0",
+    "zod": "^3.24.2"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

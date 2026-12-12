@@ -1,0 +1,104 @@
+{
+  "capturedAt": "2026-12-12T16:14:10.059Z",
+  "fixtures": [
+    {
+      "file": "greenhouse_anthropic.json",
+      "ats": "greenhouse",
+      "slug": "anthropic",
+      "companyName": "Anthropic",
+      "apiUrl": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs?content=true",
+      "jobCount": 10,
+      "sourceTotal": 718,
+      "capturedAt": "2026-12-12T16:14:05.886Z",
+      "highlights": "HTML-encoded content, USD & GBP/EUR salary bands, equity language, remote/hybrid locations, diverse seniorities, ML/systems tech tags"
+    },
+    {
+      "file": "greenhouse_cloudflare.json",
+      "ats": "greenhouse",
+      "slug": "cloudflare",
+      "companyName": "Cloudflare",
+      "apiUrl": "https://boards-api.greenhouse.io/v1/boards/cloudflare/jobs?content=true",
+      "jobCount": 10,
+      "sourceTotal": 551,
+      "capturedAt": "2026-12-12T16:14:06.902Z",
+      "highlights": "USD + GBP/EUR HTML salaries, rich false-positive numbers (401k, revenue/funding figures), global offices, Rust/Go/TS/K8s tags"
+    },
+    {
+      "file": "greenhouse_scaleai.json",
+      "ats": "greenhouse",
+      "slug": "scaleai",
+      "companyName": "Scale AI",
+      "apiUrl": "https://boards-api.greenhouse.io/v1/boards/scaleai/jobs?content=true",
+      "jobCount": 8,
+      "sourceTotal": 162,
+      "capturedAt": "2026-12-12T16:14:07.319Z",
+      "highlights": "Includes real hourly pay bands ($/hr) + annual USD bands + equity + AI/ML/LLM roles"
+    },
+    {
+      "file": "lever_zoox.json",
+      "ats": "lever",
+      "slug": "zoox",
+      "companyName": "Zoox",
+      "apiUrl": "https://api.lever.co/v0/postings/zoox?mode=json",
+      "jobCount": 10,
+      "sourceTotal": 259,
+      "capturedAt": "2026-12-12T16:14:08.736Z",
+      "highlights": "Structured salaryRange across USD & GBP, per-year-salary / per-hour-wage / bi-week-salary, hybrid & onsite workplaceType, RSU equity in salaryDescription"
+    },
+    {
+      "file": "lever_pigment.json",
+      "ats": "lever",
+      "slug": "pigment",
+      "companyName": "Pigment",
+      "apiUrl": "https://api.lever.co/v0/postings/pigment?mode=json",
+      "jobCount": 10,
+      "sourceTotal": 125,
+      "capturedAt": "2026-12-12T16:14:08.999Z",
+      "highlights": "Multi-currency structured salaryRange (USD, EUR, GBP, CAD), per-year-salary & per-month-salary, ALL 3 workplaceTypes (remote, hybrid, onsite)"
+    },
+    {
+      "file": "lever_palantir.json",
+      "ats": "lever",
+      "slug": "palantir",
+      "companyName": "Palantir",
+      "apiUrl": "https://api.lever.co/v0/postings/palantir?mode=json",
+      "jobCount": 8,
+      "sourceTotal": 309,
+      "capturedAt": "2026-12-12T16:14:09.441Z",
+      "highlights": "Tests Lever HTML salary fallback (salaryRange absent, USD ranges in description/additional HTML), remote/hybrid/onsite, null-salary roles"
+    },
+    {
+      "file": "ashby_openai.json",
+      "ats": "ashby",
+      "slug": "openai",
+      "companyName": "OpenAI",
+      "apiUrl": "https://api.ashbyhq.com/posting-api/job-board/openai?includeCompensation=true",
+      "jobCount": 10,
+      "sourceTotal": 905,
+      "capturedAt": "2026-12-12T16:14:09.871Z",
+      "highlights": "Native compensation.compensationTierSummary & summaryComponents (USD/GBP/CAD/SGD + EquityCashValue), Remote/Hybrid/OnSite, FullTime/Contract, secondaryLocations"
+    },
+    {
+      "file": "ashby_ramp.json",
+      "ats": "ashby",
+      "slug": "ramp",
+      "companyName": "Ramp",
+      "apiUrl": "https://api.ashbyhq.com/posting-api/job-board/ramp?includeCompensation=true",
+      "jobCount": 10,
+      "sourceTotal": 185,
+      "capturedAt": "2026-12-12T16:14:09.985Z",
+      "highlights": "Native compensation across FullTime, Intern, and Temporary roles; Remote/Hybrid/OnSite; USD/GBP/CAD; fintech & engineering roles"
+    },
+    {
+      "file": "ashby_linear.json",
+      "ats": "ashby",
+      "slug": "linear",
+      "companyName": "Linear",
+      "apiUrl": "https://api.ashbyhq.com/posting-api/job-board/linear?includeCompensation=true",
+      "jobCount": 8,
+      "sourceTotal": 30,
+      "capturedAt": "2026-12-12T16:14:10.059Z",
+      "highlights": "Remote-first DevTools company, mix of native compensationTierSummary & null compensation, TypeScript/React/Product Engineering roles"
+    }
+  ]
+}
