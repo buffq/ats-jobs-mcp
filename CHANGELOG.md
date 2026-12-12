@@ -2,6 +2,11 @@
 
 All notable changes to `@buffq/ats-jobs-mcp` will be documented in this file.
 
+## [1.0.1] - 2026-12-13
+
+### Changed
+- Version bump to `1.0.1` for initial public npm registry publication (`@buffq/ats-jobs-mcp`).
+
 ## [1.0.0] - 2026-12-12
 
 ### Added
