@@ -1,5 +1,7 @@
 # ats-jobs-mcp
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-buffq-ats-jobs-mcp-32b3da07/badge.svg)](https://www.tensorblock.co/mcp/servers/github-buffq-ats-jobs-mcp-32b3da07)
+
 **Fast, zero-API-key pure-HTTP Greenhouse, Lever & Ashby ATS Job Board CLI, ESM SDK, and Local Stdio MCP Server.**
 
 [![npm version](https://img.shields.io/npm/v/%40buffq%2Fats-jobs-mcp.svg)](https://www.npmjs.com/package/@buffq/ats-jobs-mcp)
